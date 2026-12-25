@@ -1,0 +1,17 @@
+name: Build JASH GTA VCS PortMaster (aarch64)
+on:
+  workflow_dispatch:
+jobs:
+  build:
+    # Native 64-bit ARM runner: no cross-compiler needed. Free for PUBLIC repositories.
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build inside Debian bookworm (glibc 2.36)
+        run: docker run --rm -v "$PWD":/w -w /w debian:bookworm bash ci/build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gtavcs-jash-portmaster
+          path: out/gtavcs-jash-portmaster.zip
+          if-no-files-found: error
