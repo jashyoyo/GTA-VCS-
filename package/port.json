@@ -1,0 +1,19 @@
+{
+  "version": 4,
+  "name": "gtavcs.zip",
+  "items": ["JASH GTA VCS.sh", "gtavcs"],
+  "items_opt": [],
+  "attr": {
+    "title": "JASH GTA VCS PortMaster",
+    "porter": ["JASH"],
+    "desc": "Native Linux port of Grand Theft Auto: Vice City Stories (PSP) built from the PSP recompilation project. Requires your own copy of the game.",
+    "inst": "Copy the decrypted EBOOT.ELF and the PSP_GAME folder from your own game into gtavcs/game (see README.md). Select+Start quits.",
+    "genres": ["action"],
+    "image": {},
+    "rtr": false,
+    "exp": true,
+    "runtime": null,
+    "reqs": [],
+    "arch": ["aarch64"]
+  }
+}

@@ -1,0 +1,3 @@
+# gptokeyb config for JASH GTA VCS. The game reads the pad directly through SDL,
+# so nothing is mapped to the keyboard; gptokeyb is only here for its
+# hotkey+start quit (it kills "VCSNative").

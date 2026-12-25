@@ -1,0 +1,4 @@
+Game data is NOT included. Run tools\Prepare-Game.ps1 on Windows (see README.md),
+or copy by hand:
+  game/EBOOT.ELF          decrypted EBOOT of your own copy of GTA Vice City Stories (PSP)
+  game/PSP_GAME/USRDIR/   from your own UMD/ISO (PSP_GAME folder, without SYSDIR)
